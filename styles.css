@@ -1,0 +1,29 @@
+.description-card {
+    background-color: #1f1f1f;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+    border-left: 4px solid #4caf50;
+}
+
+.description-card h2 {
+    margin-top: 0;
+    color: #4caf50;
+}
+
+.server-tags {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+}
+
+.tag {
+    background-color: #333333;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #a0a0a0;
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft Server Leaderboards</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Our Minecraft Server Stats</h1>
+        <p>Real-time player rankings and server data</p>
+    </header>
+
+    <main class="container">
+        <!-- About / Description Section -->
+        <section class="description-card">
+            <h2>About Our Server</h2>
+            <p>Welcome to our custom Minecraft community! We offer a unique Survival experience with player-driven economies, custom dungeons, and thriving player towns. Join a friendly community where your playtime, builds, and combat skills are tracked live on our global leaderboards below.</p>
+            <div class="server-tags">
+                <span class="tag">Version 1.21+</span>
+                <span class="tag">Survival (SMP)</span>
+                <span class="tag">Economy</span>
+                <span class="tag">No P2W</span>
+            </div>
+        </section>
+
+        <!-- Server Status Card -->
+        <section class="status-card">
+            <h2>Server Status</h2>
+            <p>Players Online: <span id="online-count">0/20</span></p>
+        </section>
+
+        <!-- Stats Leaderboard Grid -->
+        <section class="leaderboard-grid">
+            <!-- Card 1 -->
+            <div class="stat-card">
+                <h3>Most Time Played</h3>
+                <ol id="time-leaderboard">
+                    <li>
+                        <img src="https://mc-heads.net" alt="Player Avatar">
+                        <span>Steve</span>
+                        <span class="score">42 Hours</span>
+                    </li>
+                    <li>
+                        <img src="https://mc-heads.net" alt="Player Avatar">
+                        <span>Alex</span>
+                        <span class="score">38 Hours</span>
+                    </li>
+                </ol>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="stat-card">
+                <h3>Top Mob Kills</h3>
+                <ol id="kills-leaderboard">
+                    <li>
+                        <img src="https://mc-heads.net" alt="Player Avatar">
+                        <span>Notch</span>
+                        <span class="score">1,240 Kills</span>
+                    </li>
+                </ol>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        console.log("Website ready! Next step: Connect to live Minecraft data.");
+    </script>
+</body>
+</html>
